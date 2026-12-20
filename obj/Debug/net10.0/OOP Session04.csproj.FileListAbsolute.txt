@@ -1,0 +1,16 @@
+C:\Users\HP\source\repos\SmartDeliveryManagementSystem v3\SmartDeliveryManagementSystem\bin\Debug\net10.0\OOP Session04.exe
+C:\Users\HP\source\repos\SmartDeliveryManagementSystem v3\SmartDeliveryManagementSystem\bin\Debug\net10.0\OOP Session04.deps.json
+C:\Users\HP\source\repos\SmartDeliveryManagementSystem v3\SmartDeliveryManagementSystem\bin\Debug\net10.0\OOP Session04.runtimeconfig.json
+C:\Users\HP\source\repos\SmartDeliveryManagementSystem v3\SmartDeliveryManagementSystem\bin\Debug\net10.0\OOP Session04.runtimeconfig.dev.json
+C:\Users\HP\source\repos\SmartDeliveryManagementSystem v3\SmartDeliveryManagementSystem\bin\Debug\net10.0\OOP Session04.dll
+C:\Users\HP\source\repos\SmartDeliveryManagementSystem v3\SmartDeliveryManagementSystem\bin\Debug\net10.0\OOP Session04.pdb
+C:\Users\HP\source\repos\SmartDeliveryManagementSystem v3\SmartDeliveryManagementSystem\obj\Debug\net10.0\OOP Session04.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\source\repos\SmartDeliveryManagementSystem v3\SmartDeliveryManagementSystem\obj\Debug\net10.0\OOP Session04.AssemblyInfoInputs.cache
+C:\Users\HP\source\repos\SmartDeliveryManagementSystem v3\SmartDeliveryManagementSystem\obj\Debug\net10.0\OOP Session04.AssemblyInfo.cs
+C:\Users\HP\source\repos\SmartDeliveryManagementSystem v3\SmartDeliveryManagementSystem\obj\Debug\net10.0\OOP Session04.csproj.CoreCompileInputs.cache
+C:\Users\HP\source\repos\SmartDeliveryManagementSystem v3\SmartDeliveryManagementSystem\obj\Debug\net10.0\OOP Session04.dll
+C:\Users\HP\source\repos\SmartDeliveryManagementSystem v3\SmartDeliveryManagementSystem\obj\Debug\net10.0\refint\OOP Session04.dll
+C:\Users\HP\source\repos\SmartDeliveryManagementSystem v3\SmartDeliveryManagementSystem\obj\Debug\net10.0\OOP Session04.pdb
+C:\Users\HP\source\repos\SmartDeliveryManagementSystem v3\SmartDeliveryManagementSystem\obj\Debug\net10.0\OOP Session04.genruntimeconfig.cache
+C:\Users\HP\source\repos\SmartDeliveryManagementSystem v3\SmartDeliveryManagementSystem\obj\Debug\net10.0\ref\OOP Session04.dll
+C:\Users\HP\source\repos\SmartDeliveryManagementSystem v3\SmartDeliveryManagementSystem\obj\Debug\net10.0\OOP Sess.5DDD6461.Up2Date

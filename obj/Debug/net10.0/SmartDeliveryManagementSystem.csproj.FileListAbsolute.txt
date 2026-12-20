@@ -1,0 +1,16 @@
+C:\Users\HP\OneDrive\Desktop\SmartDeliveryManagementSystem v5\SmartDeliveryManagementSystem\bin\Debug\net10.0\SmartDeliveryManagementSystem.exe
+C:\Users\HP\OneDrive\Desktop\SmartDeliveryManagementSystem v5\SmartDeliveryManagementSystem\bin\Debug\net10.0\SmartDeliveryManagementSystem.deps.json
+C:\Users\HP\OneDrive\Desktop\SmartDeliveryManagementSystem v5\SmartDeliveryManagementSystem\bin\Debug\net10.0\SmartDeliveryManagementSystem.runtimeconfig.json
+C:\Users\HP\OneDrive\Desktop\SmartDeliveryManagementSystem v5\SmartDeliveryManagementSystem\bin\Debug\net10.0\SmartDeliveryManagementSystem.runtimeconfig.dev.json
+C:\Users\HP\OneDrive\Desktop\SmartDeliveryManagementSystem v5\SmartDeliveryManagementSystem\bin\Debug\net10.0\SmartDeliveryManagementSystem.dll
+C:\Users\HP\OneDrive\Desktop\SmartDeliveryManagementSystem v5\SmartDeliveryManagementSystem\bin\Debug\net10.0\SmartDeliveryManagementSystem.pdb
+C:\Users\HP\OneDrive\Desktop\SmartDeliveryManagementSystem v5\SmartDeliveryManagementSystem\obj\Debug\net10.0\SmartDeliveryManagementSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\OneDrive\Desktop\SmartDeliveryManagementSystem v5\SmartDeliveryManagementSystem\obj\Debug\net10.0\SmartDeliveryManagementSystem.AssemblyInfoInputs.cache
+C:\Users\HP\OneDrive\Desktop\SmartDeliveryManagementSystem v5\SmartDeliveryManagementSystem\obj\Debug\net10.0\SmartDeliveryManagementSystem.AssemblyInfo.cs
+C:\Users\HP\OneDrive\Desktop\SmartDeliveryManagementSystem v5\SmartDeliveryManagementSystem\obj\Debug\net10.0\SmartDeliveryManagementSystem.csproj.CoreCompileInputs.cache
+C:\Users\HP\OneDrive\Desktop\SmartDeliveryManagementSystem v5\SmartDeliveryManagementSystem\obj\Debug\net10.0\SmartDeliveryManagementSystem.dll
+C:\Users\HP\OneDrive\Desktop\SmartDeliveryManagementSystem v5\SmartDeliveryManagementSystem\obj\Debug\net10.0\refint\SmartDeliveryManagementSystem.dll
+C:\Users\HP\OneDrive\Desktop\SmartDeliveryManagementSystem v5\SmartDeliveryManagementSystem\obj\Debug\net10.0\SmartDeliveryManagementSystem.pdb
+C:\Users\HP\OneDrive\Desktop\SmartDeliveryManagementSystem v5\SmartDeliveryManagementSystem\obj\Debug\net10.0\SmartDeliveryManagementSystem.genruntimeconfig.cache
+C:\Users\HP\OneDrive\Desktop\SmartDeliveryManagementSystem v5\SmartDeliveryManagementSystem\obj\Debug\net10.0\ref\SmartDeliveryManagementSystem.dll
+C:\Users\HP\OneDrive\Desktop\SmartDeliveryManagementSystem v5\SmartDeliveryManagementSystem\obj\Debug\net10.0\SmartDel.E0ABD3B9.Up2Date
